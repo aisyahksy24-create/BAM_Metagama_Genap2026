@@ -1,0 +1,76 @@
+:root {
+    --biru-tua: #0a1931;
+    --emas: #ffcc00;
+    --abu-abu: #f4f4f4;
+    --putih: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--abu-abu);
+    margin: 0;
+    color: var(--biru-tua);
+}
+
+header {
+    background-color: var(--biru-tua);
+    color: var(--emas);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid var(--emas);
+}
+
+header h1 { margin: 0; font-size: 2.5rem; letter-spacing: 3px; }
+header p { font-style: italic; opacity: 0.9; }
+
+.container { max-width: 600px; margin: -30px auto 50px; padding: 0 15px; }
+
+.card {
+    background: var(--putih);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.step-indicator {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--emas);
+    background: var(--biru-tua);
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+h2 { margin-top: 0; border-left: 5px solid var(--emas); padding-left: 15px; }
+
+label { display: block; margin-top: 15px; font-weight: 600; }
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.btn-group { display: flex; gap: 10px; margin-top: 25px; }
+
+button { cursor: pointer; font-family: 'Poppins', sans-serif; font-weight: bold; transition: 0.3s; }
+
+.btn-next, .btn-primary { background-color: var(--biru-tua); color: var(--emas); border: none; padding: 15px; border-radius: 8px; flex: 2; }
+.btn-back { background-color: #ccc; border: none; padding: 15px; border-radius: 8px; flex: 1; }
+.btn-secondary { background: none; border: 2px dashed var(--biru-tua); color: var(--biru-tua); width: 100%; padding: 10px; margin-top: 15px; border-radius: 8px; }
+
+.instruction-text { font-style: italic; color: #555; margin-bottom: 5px; }
+
+.mentee-input-group {
+    background: #fdfdfd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 1px solid #eee;
+}
